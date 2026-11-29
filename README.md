@@ -27,3 +27,5 @@ LINKS for Q2:
 >[Programming_Exercises.py](q2/Programming_Exercises.py)
 
 >[Programming_Exercises_2.py](q2/Programming_Exercises_2.py)
+
+>[Programming_Exercise_3.py](q2/Programming_Exercise_3.py)
